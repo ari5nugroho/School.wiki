@@ -17,12 +17,12 @@ Windows 10/11 (64-bit).
 
 Langkah 1: Clone Repository
 
-* Buka Command Prompt atau PowerShell.
+* Buka Git Bash, Command Prompt atau PowerShell.
 * Jalankan perintah berikut untuk mengunduh kode sumber:
 
-git clone https://github.com/ari5nugroho/School.git
+> git clone https://github.com/ari5nugroho/School.git
 
-cd School
+![](https://media-hosting.imagekit.io//c29da71f48144c5c/Screenshot%202025-01-16%20214902.png?Expires=1831647126&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=yaBuo9FvFmI7C0nPtpZgbnp3qHnTrED~jhRapFKQiEG1ddp-SsyocfujVoiCyD5jGXTr-H7Kh9siqeTZY4gbXj~vIjs8ZzsGy3L1oa~87u2fRRuPVZd4FP5~-~YtN8vogZnQFBt0f0YEcNVEpCFQ9qU9nP7Nxl7ODBul37yh~gX4gDdzVedkfBW7kgpRm3G3GDiHo8d0v2vIE4ZsyPEMpRdDENwOnm0W0FmowsI2hDMGiXfp-fpWEWe12Qumn7rCjic8sQHdOVeSLkuGGgrcOL3bJo-XhzBqu2ZhAovCpbcl~BusBqkM610bWUdxbhUnOzJ1tGKzSGqTO-ECm5hFsw__)
 
 Langkah 2: Buka Proyek di Visual Studio
 
@@ -37,7 +37,7 @@ Langkah 3: Instalasi GunaUI
 
 Langkah 4: Setup Database SQLite
 
-* SQLite sudah terintegrasi dengan proyek. Pastikan file database (database.db) berada di folder proyek.
+* SQLite sudah terintegrasi dengan proyek. Pastikan file database DbContext.cs (database.db) berada di folder proyek.
 * Jika Anda perlu melihat atau mengedit data:
   * Unduh dan instal SQLite Database Browser.
   * Buka file database.db menggunakan SQLite Browser.
