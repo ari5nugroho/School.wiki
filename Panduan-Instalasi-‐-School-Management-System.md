@@ -1,7 +1,3 @@
-### Pendahuluan
-
-Aplikasi School Management System adalah aplikasi berbasis Windows Forms (.NET Framework) yang dirancang untuk mempermudah manajemen data sekolah. Panduan ini memberikan langkah-langkah instalasi dan konfigurasi untuk menjalankan aplikasi dengan database SQLite di lingkungan Windows.
-
 ### Persyaratan Sistem
 
 Sebelum memulai instalasi, pastikan sistem Anda memenuhi persyaratan berikut:
